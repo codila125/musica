@@ -1,5 +1,7 @@
 # MUSICA
 
+[![CI](https://github.com/codila125/musica/actions/workflows/ci.yml/badge.svg)](https://github.com/codila125/musica/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/codila125/musica.svg)](LICENSE)
+
 MUSICA is a premium-feeling, keyboard-first cassette deck for your music library. It turns your terminal into a retro hi-fi with instant browsing, crisp search, and a queue that behaves like a real tape.
 
 Built for Navidrome and Jellyfin. Tuned for speed. Designed to feel like hardware.
